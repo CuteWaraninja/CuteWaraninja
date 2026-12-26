@@ -6,7 +6,7 @@
 
 **火星的直径约是地球的一半，体积呢？** 下图用地球直径作单位，把四颗类地行星画在同一尺度下。
 
-<a href="https://github.com/CuteWaraninja/CosmosLab"><img src="./scale.svg" alt="以地球直径为 1，水星约为 0.38，金星约为 0.95，地球为 1.00，火星约为 0.53。" width="100%"></a>
+<a href="https://github.com/CuteWaraninja/CosmosLab"><img src="./scale.png" alt="以地球直径为 1，水星约为 0.38，金星约为 0.95，地球为 1.00，火星约为 0.53。" width="100%"></a>
 
 体积与直径的三次方成正比。算下来，火星的体积约为地球的 **15%**。
 
